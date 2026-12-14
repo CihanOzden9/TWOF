@@ -1,0 +1,19 @@
+# Veri işleme
+pandas>=2.2
+pyarrow>=16
+numpy>=1.26
+psutil>=5.9
+
+# İstatistik ve klasik makine öğrenmesi
+scipy>=1.13
+statsmodels>=0.14
+scikit-learn>=1.5
+
+# Derin öğrenme (GPU için: uv pip install --torch-backend=auto -r requirements.txt)
+torch>=2.3
+transformers>=4.44
+
+# Görselleştirme ve yardımcılar
+matplotlib>=3.9
+tqdm>=4.66
+pytest>=8

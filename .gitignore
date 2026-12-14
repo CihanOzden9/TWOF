@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+*.egg-info/
+
+# Veri: büyük ve yeniden indirilebilir (README > Kurulum > Veri)
+data/
+
+# Yeniden üretilebilir / makineye özel çıktılar
+ciktilar/modeller/
+ciktilar/calisma_log.txt
+
+# Editör ve işletim sistemi
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Kişisel planlama belgesi (repoda yayınlamak istersen bu satırı sil)
+Proje_Plani.pdf

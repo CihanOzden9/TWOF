@@ -1,0 +1,18 @@
+{
+  "yayin_durumu_oranlari": {
+    "açılış öncesi": 0.4377,
+    "seans içi": 0.36,
+    "kapanış sonrası": 0.1877,
+    "hafta sonu": 0.012,
+    "borsa tatili": 0.0024,
+    "yarım gün, 13:00 sonrası": 0.0002
+  },
+  "ertesi_gune_kayan_oran": 0.2063138643492015,
+  "fiyatli_satir": 684028,
+  "fiyatli_hisse": 3980,
+  "tekil_baslik": 599377,
+  "olay_getirisi_olan": 673426,
+  "hisse_gun_cifti": 438928,
+  "erken_kapanis_gunu": 24,
+  "_sure_sn": 17.9
+}

@@ -1,0 +1,28 @@
+{
+  "takvim_gun": 2621,
+  "takvim_ilk": "2009-11-02",
+  "takvim_son": "2020-04-01",
+  "istenen_hisse": 5810,
+  "bulunan_hisse": 3980,
+  "bulunamayan_hisse": 1830,
+  "haber_kapsami": 0.7684257353668071,
+  "getiri_satiri": 9617588,
+  "takvim_disi_satir": 0,
+  "eksik_gun_toplam": 6694,
+  "asiri_getiri_gunu": 2171,
+  "sicrama_gunu": 291,
+  "sorunlu_hisseler": [
+    "CCX",
+    "CRC",
+    "MOMO",
+    "NETE",
+    "PED",
+    "SPCB",
+    "SRNE",
+    "SUN",
+    "TXMD",
+    "VBIV"
+  ],
+  "supheli_satir": 26256,
+  "_sure_sn": 44.4
+}

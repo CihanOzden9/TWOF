@@ -1,0 +1,41 @@
+{
+  "onarilan_kayit": 1289,
+  "atilan_kayit": 0,
+  "huni": [
+    [
+      "Geçerli kayıtlar (onarılmış)",
+      1399179,
+      "Kırık satırlar birleştirildi"
+    ],
+    [
+      "Dönem: 2010-01-01 → 2020-03-31",
+      1339035,
+      "Fiyat seti Nisan 2020'de bitiyor"
+    ],
+    [
+      "Genel liste başlıkları çıkarıldı",
+      892238,
+      "≥ 5 hissede geçen (407.690), liste kalıbı (27.931), ikincil anma (11.176)"
+    ],
+    [
+      "Birebir tekrarlar çıkarıldı",
+      890168,
+      "Aynı başlık + aynı dakika + aynı hisse"
+    ]
+  ],
+  "genel_kurallar": {
+    "esik": 407690,
+    "liste_kalibi": 27931,
+    "ikincil_anma": 11176
+  },
+  "ters_nedensellik": 11476,
+  "haber_turleri": {
+    "diger": 539896,
+    "bilanco": 160653,
+    "hedef_fiyat": 71835,
+    "not_dusurme": 43986,
+    "not_yukseltme": 38358,
+    "kapsam_baslatma": 35440
+  },
+  "_sure_sn": 49.4
+}

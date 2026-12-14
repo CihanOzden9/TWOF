@@ -1,0 +1,18 @@
+{
+  "okunan": 4846,
+  "tekrar_cikarilan": 6,
+  "celiskili_cumle": 2,
+  "kalan": 4836,
+  "etiketler": {
+    "negative": 604,
+    "neutral": 2871,
+    "positive": 1361
+  },
+  "bolumler": {
+    "egitim": 3385,
+    "dogrulama": 725,
+    "test": 726
+  },
+  "kelime_medyan": 21.0,
+  "_sure_sn": 9.4
+}

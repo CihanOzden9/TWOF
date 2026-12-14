@@ -1,0 +1,118 @@
+{
+  "haber": {
+    "onarilan_kayit": 1289,
+    "atilan_kayit": 0,
+    "huni": [
+      [
+        "Geçerli kayıtlar (onarılmış)",
+        1399179,
+        "Kırık satırlar birleştirildi"
+      ],
+      [
+        "Dönem: 2010-01-01 → 2020-03-31",
+        1339035,
+        "Fiyat seti Nisan 2020'de bitiyor"
+      ],
+      [
+        "Genel liste başlıkları çıkarıldı",
+        892238,
+        "≥ 5 hissede geçen (407.690), liste kalıbı (27.931), ikincil anma (11.176)"
+      ],
+      [
+        "Birebir tekrarlar çıkarıldı",
+        890168,
+        "Aynı başlık + aynı dakika + aynı hisse"
+      ]
+    ],
+    "genel_kurallar": {
+      "esik": 407690,
+      "liste_kalibi": 27931,
+      "ikincil_anma": 11176
+    },
+    "ters_nedensellik": 11476,
+    "haber_turleri": {
+      "diger": 539896,
+      "bilanco": 160653,
+      "hedef_fiyat": 71835,
+      "not_dusurme": 43986,
+      "not_yukseltme": 38358,
+      "kapsam_baslatma": 35440
+    },
+    "_sure_sn": 49.4
+  },
+  "duygu_veri": {
+    "okunan": 4846,
+    "tekrar_cikarilan": 6,
+    "celiskili_cumle": 2,
+    "kalan": 4836,
+    "etiketler": {
+      "negative": 604,
+      "neutral": 2871,
+      "positive": 1361
+    },
+    "bolumler": {
+      "egitim": 3385,
+      "dogrulama": 725,
+      "test": 726
+    },
+    "kelime_medyan": 21.0,
+    "_sure_sn": 9.4
+  },
+  "fiyat": {
+    "takvim_gun": 2621,
+    "takvim_ilk": "2009-11-02",
+    "takvim_son": "2020-04-01",
+    "istenen_hisse": 5810,
+    "bulunan_hisse": 3980,
+    "bulunamayan_hisse": 1830,
+    "haber_kapsami": 0.7684257353668071,
+    "getiri_satiri": 9617588,
+    "takvim_disi_satir": 0,
+    "eksik_gun_toplam": 6694,
+    "asiri_getiri_gunu": 2171,
+    "sicrama_gunu": 291,
+    "sorunlu_hisseler": [
+      "CCX",
+      "CRC",
+      "MOMO",
+      "NETE",
+      "PED",
+      "SPCB",
+      "SRNE",
+      "SUN",
+      "TXMD",
+      "VBIV"
+    ],
+    "supheli_satir": 26256,
+    "_sure_sn": 44.4
+  },
+  "olay_gunu": {
+    "yayin_durumu_oranlari": {
+      "açılış öncesi": 0.4377,
+      "seans içi": 0.36,
+      "kapanış sonrası": 0.1877,
+      "hafta sonu": 0.012,
+      "borsa tatili": 0.0024,
+      "yarım gün, 13:00 sonrası": 0.0002
+    },
+    "ertesi_gune_kayan_oran": 0.2063138643492015,
+    "fiyatli_satir": 684028,
+    "fiyatli_hisse": 3980,
+    "tekil_baslik": 599377,
+    "olay_getirisi_olan": 673426,
+    "hisse_gun_cifti": 438928,
+    "erken_kapanis_gunu": 24,
+    "_sure_sn": 17.9
+  },
+  "kesif": {
+    "grafikler": [
+      "01_yillik_haber.png",
+      "02_veri_hunisi.png",
+      "03_yayin_saati.png",
+      "04_hisse_basina_haber.png",
+      "05_haber_turleri.png",
+      "06_fpb_uzlasi.png"
+    ],
+    "_sure_sn": 2.2
+  }
+}
